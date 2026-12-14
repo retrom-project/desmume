@@ -85,3 +85,4 @@ xcuserdata/
 
 # Static libraries
 *.a
+.retrom-build/
